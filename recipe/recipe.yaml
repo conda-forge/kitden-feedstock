@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "1.1.1"
+  version: "1.2.0"
   python_min: "3.13"
 
 package:
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/k/kitden/kitden-${{ version }}.tar.gz
-  sha256: 34960459a73d11d044e37b46697a6979311e63c38d35d5478c72c971b606e3b8
+  sha256: ee8b085eb860b7214c95b15d5c7b9dc38fd4863efddfa783f06355de8a2a7c0e
 
 build:
   number: 0
